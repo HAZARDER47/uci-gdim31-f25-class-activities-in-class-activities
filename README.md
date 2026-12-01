@@ -114,6 +114,7 @@ Planned the UI system, including the HUD, item rarity points, and final score di
 Clarified how the GameManager communicates with the HUD and GameOverUI.
 
 Identified what I need to implement next and developed a clearer understanding of how the different game systems work together.
+<img width="1977" height="1111" alt="5_S ~3P 00GFJL R`7A7VI" src="https://github.com/user-attachments/assets/df2a03c9-d076-4590-89e7-029dc6cb2708" />
 
 ## Open-Source Assets
 ### W1
