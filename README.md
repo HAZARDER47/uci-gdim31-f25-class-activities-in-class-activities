@@ -105,6 +105,16 @@ Focused on the UI system and identified the necessary GameObjects and Components
 Discussed how the UI interacts with other game systems.
 
 Created a diagram to help organize the structure of the UI before coding.
+
+### W10
+Worked with my classmates on the Game System Plan for our final project.
+
+Planned the UI system, including the HUD, item rarity points, and final score display.
+
+Clarified how the GameManager communicates with the HUD and GameOverUI.
+
+Identified what I need to implement next and developed a clearer understanding of how the different game systems work together.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
